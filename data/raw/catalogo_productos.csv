@@ -1,0 +1,25 @@
+﻿sku,nombre_producto,departamento,categoria,marca,costo_unitario,precio_lista
+SKU-1001,Leche Entera 1L,lacteos,Leche,Alpina,18.5,26.0
+SKU-1002,Yogurt Natural 900g,Lacteos,Yogurt,Lala,28.0,41.5
+SKU-1003,Queso Panela 400g,Lacteos,Quesos,Fud,42.0,59.0
+SKU-1004,Huevo Blanco 18 pzas,perecederos,Huevo,San Juan,39.0,54.0
+SKU-1005,Manzana Roja kg,perecederos,Frutas,Huerta Norte,31.0,48.0
+SKU-1006,  Platano Chiapas kg ,Perecederos,Frutas,Tropical,14.0,24.5
+SKU-1007,  Pechuga de Pollo kg ,perecederos,Carnes,Bachoco,88.0,124.0
+SKU-1008,Pan de Caja Blanco 680g,Abarrotes,Panaderia,Bimbo,34.0,47.0
+SKU-1009,  Arroz Super Extra 1kg ,Abarrotes,Granos,Verde Valle,22.0,33.0
+SKU-1010,Frijol Negro 1kg,abarrotes,Granos,Verde Valle,29.0,43.0
+SKU-1011,Aceite Vegetal 900ml,Abarrotes,Aceites,Nutrioli,35.0,49.5
+SKU-1012,Cafe Soluble 200g,abarrotes,Cafe,Nescafe,78.0,115.0
+SKU-1013,Atun en Agua 140g,Abarrotes,Enlatados,Dolores,15.5,23.0
+SKU-1014,  Refresco Cola 2L ,bebidas,Refrescos,Coca-Cola,26.0,38.0
+SKU-1015,Agua Natural 1.5L,Bebidas,Agua,Bonafont,9.5,16.0
+SKU-1016,Jugo de Naranja 1L,Bebidas,Jugos,Jumex,21.0,32.0
+SKU-1017,Cerveza Clara 6-pack,Bebidas,Cervezas,Modelo,79.0,114.0
+SKU-1018,Detergente Polvo 1kg,Limpieza,Lavanderia,Ariel,37.0,54.0
+SKU-1019,Papel Higienico 12 rollos,Higiene,Papel,Petalo,68.0,96.0
+SKU-1020,Shampoo Reparacion 650ml,Higiene,Cuidado Capilar,Pantene,62.0,89.0
+SKU-1021,Pasta Dental 150ml,higiene,Cuidado Bucal,Colgate,24.0,36.5
+SKU-1022,  Audifonos Inalambricos ,Electronica,Audio,Xiaomi,260.0,449.0
+SKU-1023,  Cable USB-C Carga Rapida ,Electronica,Accesorios,Anker,95.0,179.0
+SKU-1024,  Foco LED 10W Pack 2 ,Electronica,Iluminacion,Philips,55.0,95.0

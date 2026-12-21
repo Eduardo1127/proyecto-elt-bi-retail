@@ -1,0 +1,7 @@
+﻿id_tienda,nombre_tienda,formato,ciudad,region
+T-001,Sucursal Centro,Hipermercado,CDMX,Centro
+T-002,Sucursal Polanco,Supermercado,CDMX,Centro
+T-003,Sucursal Express Roma,Express,CDMX,Centro
+T-004,Sucursal Valle,Hipermercado,Monterrey,Norte
+T-005,Sucursal Cumbres,Supermercado,Monterrey,Norte
+T-006,Sucursal Providencia,Supermercado,Guadalajara,Occidente
