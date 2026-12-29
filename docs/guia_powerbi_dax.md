@@ -95,4 +95,4 @@ DIVIDE(
 3. **Página 3 — Gobierno y Calidad de Datos (tu diferenciador):**
    - **Tarjetas:** Total de registros procesados y `% Registros Rechazados`.
    - **Gráfica de barras:** `total_registros` por `motivo_rechazo` (filtrando `estado = "RECHAZADO"`).
-   - **Mensaje en entrevista:** *"No solo construyo gráficas; antes de publicar los KPIs, el pipeline separa registros inválidos en cuarentena para no contaminar los reportes de Dirección."*
+     
